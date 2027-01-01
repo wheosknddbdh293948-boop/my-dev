@@ -1,0 +1,25 @@
+:root { --head:58px; --rail:214px }
+#workspace,.docs,.doc{display:flex;align-items:center;min-width:0}
+#workspace{gap:7px;padding:12px 0 0;border-bottom:1px solid var(--border)}
+.docs{overflow-x:auto;gap:4px}
+.doc{flex:none;border:1px solid transparent;border-bottom:0;border-radius:8px 8px 0 0}
+.doc.active{background:var(--card);border-color:var(--border);box-shadow:inset 0 2px var(--accent)}
+.doc button:first-child{padding:0 6px 0 14px;font-size:14px}
+.doc button span{max-width:175px;text-overflow:ellipsis;overflow:hidden}
+.doc button:last-child,.new{font-size:19px}
+.doc.active button{color:var(--accent)}
+.new{margin-right:auto}
+.action{font-size:14px;padding:0 10px}
+.action:hover,.new:hover{background:var(--card)}
+.hero{min-height:104px;padding:12px 0}
+.land img{max-height:76px}
+h1{font-size:1.65rem}
+#bar{margin-bottom:14px}
+main{padding:0 24px}
+footer{height:40px}
+.panels{min-height:290px}
+nav h3{margin-top:16px}
+nav a{min-height:38px}
+@media(max-width:940px){:root{--rail:0px}}
+@media(max-height:710px){.hero{min-height:72px}.hero p{display:none}.land img{max-height:50px}footer{height:30px}}
+

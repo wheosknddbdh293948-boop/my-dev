@@ -1,0 +1,26 @@
+{
+  "productName": "my dev",
+  "version": "0.2.0",
+  "identifier": "com.muzistudio.mydev",
+  "build": { "frontendDist": "desktop-ui" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [{
+      "title":"my dev · 开发工具",
+      "width":1280, "height":830, "minWidth":860, "minHeight":620,
+      "center":true, "dragDropEnabled":false, "resizable":true
+    }],
+    "security": {
+      "csp": "default-src 'self'; connect-src 'self' ipc: http://ipc.localhost; style-src 'self' 'unsafe-inline'; script-src 'self'; worker-src 'self' blob:; img-src 'self' data:; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "publisher":"Muzi Studio",
+    "icon":["my-dev.ico"],
+    "windows": {
+      "nsis":{"languages":["SimpChinese","English"],"displayLanguageSelector":true,"installMode":"currentUser","installerIcon":"my-dev.ico"}
+    }
+  }
+}

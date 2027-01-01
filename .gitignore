@@ -1,0 +1,8 @@
+/node_modules/
+/desktop-ui/
+/target/
+/gen/
+/release/
+*.exe
+*.zip
+.env*

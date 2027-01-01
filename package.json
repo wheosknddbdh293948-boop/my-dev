@@ -1,0 +1,18 @@
+{
+  "name": "my-dev-desktop",
+  "private": true,
+  "version": "0.2.0",
+  "scripts": {
+    "test": "node --test test.cjs",
+    "prepare:ui": "node desktop-build.cjs",
+    "desktop": "node desktop-build.cjs && tauri build --bundles nsis"
+  },
+  "dependencies": {
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.9.0",
+    "esbuild": "0.25.12"
+  }
+}

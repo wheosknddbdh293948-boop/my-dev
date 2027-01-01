@@ -1,0 +1,27 @@
+[package]
+name = "my-dev"
+version = "0.2.0"
+description = "my dev desktop developer tools"
+edition = "2021"
+build = "build.rs"
+
+[[bin]]
+name = "my-dev"
+path = "main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+rfd = "0.15"
+open = "5"
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]
+
+[profile.release]
+opt-level = 1
+strip = true
+codegen-units = 64
+
