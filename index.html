@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="my dev 中文开发工具，支持 JSON 格式化、CSV 转换、MySQL 辅助、编码、正则和文本对比。在设备本地处理。">
+<title>my dev · 开发工具</title>
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <button id="menu" aria-label="工具菜单" data-i="menu"></button>
+  <a class="brand" href="#json"><img alt="" src="logo.svg">my dev</a>
+  <div class="crumb"><span data-i="grid"></span>开发工具 <span data-i="chevron"></span><b id="trail"></b></div>
+  <div class="right">
+    <button id="privacy" data-i="shield">本地处理</button>
+    <button id="theme" aria-label="切换主题" title="切换主题"></button>
+    <a class="icon" href="https://github.com/wheosknddbdh293948-boop/my-dev" id="gh" aria-label="GitHub 公开源码" title="GitHub 公开源码" target="_blank" rel="noopener noreferrer" data-i="github"></a>
+  </div>
+</header>
+<div id="shade" hidden></div>
+<aside>
+  <button id="search" data-i="search">搜索工具<kbd>Ctrl K</kbd></button>
+  <nav aria-label="工具"></nav>
+  <div class="asideBottom">
+    <button id="help" data-i="keyboard">快捷键</button>
+    <button id="about" data-i="info">关于 my dev<small>v0.1.0</small></button>
+  </div>
+</aside>
+<main>
+  <section class="hero">
+    <div><div class="heading"><h1></h1><button id="star" data-i="star"></button></div>
+    <p id="desc"></p></div>
+    <div class="land"><img alt="" src="pixel.svg"></div>
+  </section>
+  <section id="bar">
+    <div id="modes"></div>
+    <label id="indentBox"><span data-i="indent"></span><select aria-label="缩进空格" id="indent"><option value="2">2 空格</option><option value="4">4 空格</option></select><span data-i="down"></span></label>
+    <div id="patternBox" hidden><input id="regex" placeholder="正则表达式" aria-label="正则表达式" spellcheck="false"><input id="flags" placeholder="gim" aria-label="匹配标志" spellcheck="false"></div>
+    <div class="runGroup"><label id="autoLabel"><input type="checkbox" id="auto" checked><span></span>自动处理</label><button id="run" data-i="play" title="运行 (Ctrl + Enter)">运行</button></div>
+  </section>
+  <div class="panels">
+    <section class="panel input">
+      <div class="tools"><strong data-i="input">输入</strong>
+      <button data-i="sample" id="sample">示例</button><button data-i="folder" id="open" title="打开本地文本文件" aria-label="打开本地文本文件"></button><button id="clear" data-i="trash" title="清空" aria-label="清空"></button><button class="expand" data-i="expand" title="展开" aria-label="展开输入"></button></div>
+      <input type="file" id="file" hidden>
+      <div class="edit"><pre id="inLines" aria-hidden="true"></pre><div class="source">
+        <pre id="paint" aria-hidden="true"></pre>
+        <textarea id="source" aria-label="输入内容" wrap="off" placeholder="粘贴文本或拖入文件…" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+      </div></div>
+      <div id="other" hidden><b>新文本</b><textarea id="compare" aria-label="新文本" placeholder="输入要对比的新文本…" spellcheck="false"></textarea></div>
+      <div class="meta"><span id="cursor"></span><span id="chars"></span></div>
+    </section>
+    <section class="panel output">
+      <div class="tools"><strong data-i="output">输出</strong>
+      <button data-i="copy" id="copy">复制</button><button id="save" data-i="save" title="下载结果" aria-label="下载结果"></button><button class="expand" data-i="expand" title="展开" aria-label="展开输出"></button></div>
+      <div class="edit"><pre id="outLines" aria-hidden="true"></pre><pre id="result" tabindex="0" aria-label="输出结果"></pre></div>
+      <div class="meta"><span id="status" role="status"></span><span id="size"></span></div>
+    </section>
+  </div>
+  <footer><span id="tip"></span><span>UTF-8</span></footer>
+</main>
+<dialog><div class="title"><strong></strong><button data-i="x" aria-label="关闭"></button></div><div id="content"></div></dialog>
+<div id="notice" role="status" hidden></div>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body></html>
